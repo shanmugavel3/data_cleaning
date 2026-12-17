@@ -1,0 +1,7 @@
+id,name,email,age
+101,Ravi,ravi@gmail.com,25
+102,Priya,priya@gmail.com,28
+103,Kumar,invalidemail,30
+104,,sam@gmail.com,24
+105,Arun,arun@gmail.com,-5
+101,Ravi,ravi@gmail.com,25

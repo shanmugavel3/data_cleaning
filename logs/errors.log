@@ -1,0 +1,4 @@
+WARNING - Row 4 | ID: 103 | Reason: Invalid email address
+WARNING - Row 5 | ID: 104 | Reason: name is required
+WARNING - Row 6 | ID: 105 | Reason: Age must be between 18 and 100
+WARNING - Row 7 | ID: 101 | Reason: Duplicate customer ID
